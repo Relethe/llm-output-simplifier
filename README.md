@@ -161,3 +161,5 @@ RUNNING.md   完整实验管线运行说明
 
 ## 许可
 本项目为实验性工具，使用请自行评估风险，精简结果务必人工核对。
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/relethe-llm-output-simplifier-esffst?v=0fe0f52d88c7916b65ad92973f97486c)](https://m8ven.ai/mcp/relethe-llm-output-simplifier-esffst?s=readme)
